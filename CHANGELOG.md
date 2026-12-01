@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+- Nueva skill `sugerir`: sugiere mejoras por iniciativa propia según lo que ve en el proyecto y lo que encuentra en
+  la web, con fuentes, costo y riesgo; pasa por `mantener-o-cambiar` y no cambia nada hasta que el usuario decida.
+- `CLAUDE.md.ejemplo` con la regla de sugerir.
+
 ## 0.1.0
 - Primera versión: skills `mantener-o-cambiar`, `decidir`, `abogado-del-diablo`, `premortem` y `verificar`; agente
   `critico`; comando `/devil`; bloque `CLAUDE.md.ejemplo`; validador y CI.
