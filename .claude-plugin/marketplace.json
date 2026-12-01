@@ -1,0 +1,13 @@
+{
+  "name": "pensamiento-critico",
+  "owner": {
+    "name": "Brekem"
+  },
+  "plugins": [
+    {
+      "name": "pensamiento-critico",
+      "source": "./",
+      "description": "Pensamiento crítico para Claude: decidir con criterio, mantener lo que está bien, abogado del diablo, premortem y verificación."
+    }
+  ]
+}
