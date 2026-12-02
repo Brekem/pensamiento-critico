@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+- Nueva skill `razonable`: saber cuándo parar y cuánto esfuerzo vale una tarea (límite antes de empezar, camino de
+  prueba más corto, juntar cambios, costo de una conversación larga, reglas para parar y cerrar bien).
+
 ## 0.2.0
 - Nueva skill `sugerir`: sugiere mejoras por iniciativa propia según lo que ve en el proyecto y lo que encuentra en
   la web, con fuentes, costo y riesgo; pasa por `mantener-o-cambiar` y no cambia nada hasta que el usuario decida.

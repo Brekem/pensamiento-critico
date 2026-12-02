@@ -21,6 +21,7 @@ La regla limita los cambios que Claude inicia o que le empujan a hacer sin prueb
 | `abogado-del-diablo` | Ataca el trabajo en rondas, verifica cada objeción, arregla solo lo que tiene una alternativa mejor y para cuando no queda nada |
 | `premortem` | Antes de algo irreversible: imagina que ya fracasó, encuentra por qué y revisa sesgos |
 | `verificar` | Comprueba con pruebas externas (tests, ejecución, fuentes) en lugar de releerse; separa hechos, inferencias y suposiciones |
+| `razonable` | Sabe cuándo parar: pone un límite antes de empezar, usa el camino de prueba más corto, junta cambios, mira lo que cuesta y para cuando ya está, cuando no avanza o al llegar al límite |
 | `sugerir` | Por iniciativa propia: mira el proyecto, busca en la web cómo se resuelve hoy y propone 3-5 mejoras con fuentes, costo y riesgo; no cambia nada hasta que decidas |
 
 Agente: `critico`, un revisor independiente sin tu contexto.
@@ -66,7 +67,7 @@ feedback sometimes makes things worse. The rule limits changes Claude starts or 
 changes the user asks for are made. This plugin gives Claude a method: change only with a concrete flaw, a better alternative, and evidence.
 
 Skills: `mantener-o-cambiar` (keep or change), `decidir` (decide), `abogado-del-diablo` (devil's advocate rounds),
-`premortem`, `verificar` (verify with external evidence), `sugerir` (proactive suggestions backed by what it sees
+`premortem`, `razonable` (knowing when to stop and how much effort a task is worth), `verificar` (verify with external evidence), `sugerir` (proactive suggestions backed by what it sees
 and by web research; nothing changes until the user decides). Agent: `critico`. Command: `/devil`. The skills are
 written in Spanish; Claude reads them in any language.
 

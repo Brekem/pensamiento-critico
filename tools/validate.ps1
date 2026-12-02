@@ -69,7 +69,7 @@ foreach ($f in $allMd) {
     foreach ($m in [regex]::Matches($t, '`([a-z]+(?:-[a-z]+)*)`')) {
         $n = $m.Groups[1].Value
         if ($n -eq $plugin.name) { continue }
-        if ($n -match '^(mantener|abogado|decid|premort|verific|critic|suger)' -and $n -notin $known) { Add-Err "$($f.Name): menciona '$n', que no es ninguna skill ni agente" }
+        if ($n -match '^(mantener|abogado|decid|premort|verific|critic|suger|razon)' -and $n -notin $known) { Add-Err "$($f.Name): menciona '$n', que no es ninguna skill ni agente" }
     }
 }
 
