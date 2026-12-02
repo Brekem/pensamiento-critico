@@ -28,7 +28,8 @@ De más fuerte a más débil:
 - "Está terminado" → ¿cumple cada punto de lo pedido? Repásalos uno a uno.
 - "La fuente dice X" → ¿la fuente dice X, o algo parecido? Cita con cuidado; no exageres.
 - "No hay errores" → ¿qué buscaste y cómo? Di el alcance de la búsqueda.
-- Prueba también el caso negativo: rompe algo a propósito y comprueba que la verificación lo detecta.
+- Cuando la verificación es la única defensa (un test o validador nuevo), prueba también el caso negativo: rompe algo a propósito y comprueba que la verificación lo detecta. Hazlo en una
+  copia, una rama o un archivo temporal, nunca en datos reales del usuario, y deja todo como estaba.
 
 ## 4. Calibra y comunica
 - Usa palabras de confianza con sentido: "comprobado", "probable", "no verificado".

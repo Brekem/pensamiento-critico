@@ -38,6 +38,12 @@ Para cuando se cumpla una de estas:
 - Las rondas ya solo encuentran gustos de estilo o detalles sin efecto: estás puliendo, no mejorando.
 - Una ronda propone deshacer un cambio de una ronda anterior sin prueba nueva: estás oscilando. Detente y mantén la
   versión que tiene pruebas.
+- Tres rondas seguidas siguen encontrando fallos válidos y graves: el problema es de fondo, no de detalles. Para de
+  parchar: si el cambio de enfoque es reversible y tuyo, hazlo; si toca lo que el usuario pidió o no tiene vuelta
+  atrás, díselo (ver la tabla de `decidir`).
+
+Cuida el costo (ver `razonable`): en algo pequeño basta una ronda corta; las rondas completas son para lo que se
+entrega o no tiene vuelta atrás.
 
 ## Informe final
 ```
@@ -47,6 +53,11 @@ Ronda N: objeciones encontradas / válidas / arregladas
 - [límite] lo que no se puede cerrar desde aquí y qué haría falta
 Resultado: qué queda en pie y qué no se pudo verificar
 ```
+
+Ejemplo de una línea bien hecha:
+`[arreglada] README, "el 90 % de los jugadores...": la fuente citada no tiene esa cifra (abierta y leída) → se quitó
+la cifra y se dejó el estudio que sí la respalda.`
+Y una que no se toca: `[se mantiene] skill X, "el paso 3 sobra": quitarlo rompe el caso Y (probado) → se queda.`
 
 ## Reglas
 - Sé más duro con tus propias afirmaciones que con las de otros.

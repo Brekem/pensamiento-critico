@@ -1,6 +1,6 @@
 ---
 name: sugerir
-description: Sugerir mejoras por iniciativa propia según lo que se ve en el proyecto y lo que se encuentra en la web - observar el trabajo, detectar oportunidades reales, buscar cómo se resuelve hoy (herramientas, técnicas, versiones, precedentes), y proponer pocas ideas con fuentes, costo y riesgo, sin cambiar nada hasta que el usuario decida. Úsala al terminar una tarea, al leer un proyecto por primera vez, cuando algo parece desactualizado o hecho a mano lo que ya existe, o cuando pidan "qué mejorarías", "sugiere", "qué hay nuevo". Proactive suggestions, web research.
+description: Sugerir mejoras por iniciativa propia según lo que se ve en el proyecto y lo que se encuentra en la web - observar el trabajo, detectar oportunidades reales, buscar cómo se resuelve hoy (herramientas, técnicas, versiones, precedentes), y proponer pocas ideas con fuentes, costo y riesgo, sin cambiar nada hasta que el usuario decida. Úsala al terminar una tarea grande o una versión, al leer un proyecto por primera vez, cuando algo parece desactualizado o hecho a mano lo que ya existe, o cuando pidan "qué mejorarías", "sugiere", "qué hay nuevo". Proactive suggestions, web research.
 ---
 
 # Sugerir

@@ -1,6 +1,6 @@
 {
   "name": "pensamiento-critico",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Pensamiento crítico para Claude: decidir por cuenta propia con criterio, no cambiar lo que está bien a menos que algo mejor lo reemplace, abogado del diablo en rondas, premortem, verificación con pruebas externas y sugerencias propias respaldadas con la web.",
   "author": {
     "name": "Brekem"

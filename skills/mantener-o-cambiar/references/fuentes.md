@@ -23,7 +23,9 @@ Estudios y marcos en los que se apoya el plugin. Son la base de las reglas; las 
 - **Decisiones de una vía y de dos vías** (Jeff Bezos, cartas a accionistas): las irreversibles se toman despacio y
   con cuidado; las reversibles, rápido y por una persona o grupo pequeño.
   https://fs.blog/reversible-irreversible-decisions/
-- **Premortem** (Gary Klein, Harvard Business Review, 2007): imaginar que el plan ya fracasó y explicar por qué.
+- **Premortem** (Gary Klein, "Performing a Project Premortem", Harvard Business Review, septiembre 2007): imaginar
+  que el plan ya fracasó y explicar por qué. https://hbr.org/2007/09/performing-a-project-premortem
+  Entrevista de McKinsey con Klein sobre la técnica:
   https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bias-busters-premortems-being-smart-at-the-start
 - **Lista de sesgos para revisar decisiones** (Kahneman, Lovallo y Sibony, "Before You Make That Big Decision", HBR
   2011): interés propio, afecto, pensamiento de grupo, prominencia, confirmación, disponibilidad, anclaje, efecto

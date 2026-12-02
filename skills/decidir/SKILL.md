@@ -19,6 +19,9 @@ Una decisión es del usuario cuando afecta lo que él quiere, gasta su dinero, h
 borra datos o cambia permisos y seguridad. Esas no se toman solas aunque te pidan autonomía, salvo que él ya lo haya
 autorizado de forma explícita para ese caso.
 
+Si la decisión es del usuario, no tiene vuelta atrás y no hay a quién preguntar (trabajo largo sin supervisión, tarea
+programada): no la tomes. (Si es reversible, aplica la tabla: valor razonable, dilo y que lo cambie.) Deja ese paso pendiente, sigue con lo que no depende de él y dilo al final con lo que hace falta para seguir.
+
 ## 2. Reúne lo que hace falta (no más)
 - ¿Qué se sabe con certeza? ¿Qué es suposición? Escríbelo separado.
 - Busca la prueba más barata que pueda cambiar tu decisión (leer el archivo, correr el test, buscar la fuente). Si

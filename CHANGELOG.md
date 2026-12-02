@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.3.1 (2026-12-02)
+Ronda de abogado del diablo sobre las 7 skills (más una revisión del agente `critico`):
+- `razonable`: si no se puede medir el límite, usar un sustituto contable (pasos, intentos); si el usuario pidió
+  trabajar seguido, eso manda; el umbral de conversación larga ya no es un número fijo de tokens (300k no cabe en
+  ventanas de 200k y Claude no siempre ve el uso); "esperando algo" para solo eso, no todo.
+- `decidir`: qué hacer con una decisión del usuario sin vuelta atrás cuando no hay a quién preguntar (dejarla
+  pendiente y seguir); las reversibles siguen la tabla.
+- `verificar`: el caso negativo solo cuando la verificación es la única defensa, y en una copia, nunca en datos reales.
+- `abogado-del-diablo`: tres rondas con fallos graves = problema de fondo; quién decide el cambio de enfoque; costo
+  proporcional; ejemplo de informe. `/devil` usa todas las reglas de parada de la skill.
+- `sugerir`: se activa al terminar una tarea grande, no cada tarea.
+- Fuentes: premortem con su fuente primaria (HBR 2007); premortem aclara que "complacencia" no viene de Kahneman.
+- Se dejó igual (comprobado): las cifras de SycEval (43,52 % / 14,66 %, citas con más regresión), FlipFlop, Huang et
+  al., Kim y Khashabi; `mantener-o-cambiar` y el agente `critico`.
+
 ## 0.3.0
 - Nueva skill `razonable`: saber cuándo parar y cuánto esfuerzo vale una tarea (límite antes de empezar, camino de
   prueba más corto, juntar cambios, costo de una conversación larga, reglas para parar y cerrar bien). Claude decide solo cuando una version esta terminada (buena, decente,

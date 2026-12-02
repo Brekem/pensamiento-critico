@@ -13,7 +13,9 @@ avanza o cuando sigue costando más de lo que da.
 - ¿Cuál es la señal de "listo"? Una prueba que pasa, una foto aprobada, un número medido. Sin señal no se sabe cuándo
   parar.
 - Si el usuario dio un límite ("hasta el 90 %", "media hora"), ese manda. Mídelo de verdad (herramienta de uso, reloj),
-  no lo adivines.
+  no lo adivines. Si no tienes cómo medirlo, dilo y usa un sustituto que sí puedas contar (pasos, intentos, archivos).
+- Si el usuario pidió trabajar seguido ("sigue", "dale hasta que se acabe"), eso también manda: encadena las tareas
+  que pidió sin esperar entre una y otra, y aplica estas reglas dentro de cada una.
 
 ## 2. Usa el camino de prueba más corto
 El costo de una tarea es casi siempre **cuántas veces das la vuelta** de cambiar y comprobar.
@@ -24,8 +26,10 @@ El costo de una tarea es casi siempre **cuántas veces das la vuelta** de cambia
 - Cambia una cosa a la vez solo cuando necesitas saber cuál causó qué; si no, junta.
 
 ## 3. Mira lo que cuesta mientras trabajas
-- Cada paso relee toda la conversación: una conversación larga hace caro hasta lo pequeño. Si pasa de ~300k tokens,
-  propón seguir en una sesión nueva con un resumen corto (lo importante tiene que estar en archivos, no solo en el chat).
+- Cada paso relee toda la conversación: una conversación larga hace caro hasta lo pequeño. Si puedes ver el uso de
+  contexto y pasa de la mitad, o si no lo ves pero ya llevas muchas lecturas grandes y vueltas largas, o el sistema
+  avisa que va a resumir, propón seguir en una sesión nueva con un resumen
+  corto (lo importante tiene que estar en archivos, no solo en el chat).
 - No leas archivos enteros ni salidas largas si basta un pedazo.
 - Lo que corre solo (compilar, medir) va en segundo plano; no gastes vueltas esperando.
 
@@ -35,7 +39,8 @@ Para, o cambia de enfoque, cuando pase cualquiera de estas:
 - **Dos intentos sin avance** con el mismo enfoque: el tercero igual no sirve. Cambia de enfoque o pregunta.
 - **El costo de la siguiente vuelta pasa lo que vale la mejora** (rendimientos que bajan).
 - **Llegaste al límite** que se puso o que dio el usuario: cierra (guardar, subir, resumen), no empieces algo nuevo.
-- **Estás esperando algo que no controlas** (una decisión del usuario, un permiso, una descarga): dilo y para.
+- **Estás esperando algo que no controlas** (una decisión del usuario, un permiso, una descarga): dilo y
+  para eso; sigue con lo que no depende de ello, si lo hay.
 - **El usuario dice "para", "detente" o "pera":** para de inmediato y di en qué quedó todo.
 
 ## 5. "Terminado" lo decides tú (aunque no haya tiempo definido)
@@ -46,7 +51,8 @@ Tienes el poder de decidir solo cuándo una versión está terminada:
   seguir puliendo.
 - Al terminar, deja apuntado **cómo más se podría subir** (las siguientes mejoras, en orden), para la próxima vuelta.
 - **Las mejoras van en vueltas aparte, con pausas largas** que decide el usuario (4, 8, 12 horas, lo que quiera). No
-  encadenes una mejora tras otra sin parar: termina, entrega, y espera la siguiente vuelta.
+  encadenes por tu cuenta una mejora tras otra sin parar: termina, entrega, y espera la siguiente vuelta. (Si el
+  usuario ya pidió trabajar seguido, cada tarea que pidió es una vuelta; las mejoras que nadie pidió siguen esperando.)
 
 ## 6. Al parar, cierra bien
 - Deja todo guardado y en un estado que funcione (nada a medias sin avisar).

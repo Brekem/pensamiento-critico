@@ -27,7 +27,8 @@ Antes de comprometerte, pregúntate:
 - **Disponibilidad**: ¿estoy usando el ejemplo más reciente o el más representativo?
 - **Efecto halo**: ¿me fío de algo porque lo demás de la misma fuente era bueno?
 - **Complacencia**: ¿elijo esto porque es lo correcto o porque es lo que el usuario parece querer oír?
-(Basada en la lista de Kahneman, Lovallo y Sibony; ver `mantener-o-cambiar/references/fuentes.md`.)
+(Basada en la lista de Kahneman, Lovallo y Sibony; "complacencia" no está en esa lista: se añadió por los estudios
+de complacencia en modelos de lenguaje. Ver `mantener-o-cambiar/references/fuentes.md`.)
 
 ## Resultado
 Una nota corta: los tres riesgos principales, qué se hizo con cada uno, el plan B y el punto de no retorno. Si el
