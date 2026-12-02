@@ -22,7 +22,7 @@ La regla limita los cambios que Claude inicia o que le empujan a hacer sin prueb
 | `premortem` | Antes de algo irreversible: imagina que ya fracasó, encuentra por qué y revisa sesgos |
 | `verificar` | Comprueba con pruebas externas (tests, ejecución, fuentes) en lugar de releerse; separa hechos, inferencias y suposiciones |
 | `razonable` | Sabe cuándo parar: pone un límite antes de empezar, usa el camino de prueba más corto, junta cambios, mira lo que cuesta y para cuando ya está, cuando no avanza o al llegar al límite |
-| `sugerir` | Por iniciativa propia: mira el proyecto, busca en la web cómo se resuelve hoy y propone 3-5 mejoras con fuentes, costo y riesgo; no cambia nada hasta que decidas |
+| `sugerir` | Por iniciativa propia: mira el proyecto, busca en la web cómo se resuelve hoy y propone las mejoras que valgan la pena (sin número fijo) con fuentes, costo y riesgo; no cambia nada hasta que decidas |
 
 Agente: `critico`, un revisor independiente sin tu contexto.
 Comando: `/devil [qué revisar]` (o `/pensamiento-critico:devil` si otro plugin usa el mismo nombre), abogado del

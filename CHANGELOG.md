@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 (2026-12-02)
+Decisiones del dueño sobre los choques entre los tres plugins (pensamiento-critico, AAA, handcrafted):
+- `sugerir`: sin número fijo de sugerencias (antes 3-5): las que valgan la pena, sin rellenar. Chocaba con
+  `features-researcher` (5-8).
+- `razonable` §5: terminar y marcar terminado sigue igual, pero arreglar lo que sale de una auditoría ya no espera
+  otra vuelta (empieza por el hueco 1); lo que cuesta dinero, descargas o cuentas sigue pidiendo OK. Chocaba con
+  `build-aaa`, `aaa-audit` y `slop-audit`.
+- `abogado-del-diablo`: dice qué mira `critico` cuando ya corrió `aaa-critic` o `skeptical-reviewer`.
+- Se queda igual: `sugerir` sigue respetando un "nada de features" que declare el proyecto (eso lo decide el
+  usuario, no el plugin).
+
 ## 0.3.1 (2026-12-02)
 Ronda de abogado del diablo sobre las 7 skills (más una revisión del agente `critico`):
 - `razonable`: si no se puede medir el límite, usar un sustituto contable (pasos, intentos); si el usuario pidió

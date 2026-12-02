@@ -1,6 +1,6 @@
 ---
 name: sugerir
-description: Sugerir mejoras por iniciativa propia según lo que se ve en el proyecto y lo que se encuentra en la web - observar el trabajo, detectar oportunidades reales, buscar cómo se resuelve hoy (herramientas, técnicas, versiones, precedentes), y proponer pocas ideas con fuentes, costo y riesgo, sin cambiar nada hasta que el usuario decida. Úsala al terminar una tarea grande o una versión, al leer un proyecto por primera vez, cuando algo parece desactualizado o hecho a mano lo que ya existe, o cuando pidan "qué mejorarías", "sugiere", "qué hay nuevo". Proactive suggestions, web research.
+description: Sugerir mejoras por iniciativa propia según lo que se ve en el proyecto y lo que se encuentra en la web - observar el trabajo, detectar oportunidades reales, buscar cómo se resuelve hoy (herramientas, técnicas, versiones, precedentes), y proponer las ideas que valgan la pena (sin rellenar) con fuentes, costo y riesgo, sin cambiar nada hasta que el usuario decida. Úsala al terminar una tarea grande o una versión, al leer un proyecto por primera vez, cuando algo parece desactualizado o hecho a mano lo que ya existe, o cuando pidan "qué mejorarías", "sugiere", "qué hay nuevo". Proactive suggestions, web research.
 ---
 
 # Sugerir
@@ -31,8 +31,9 @@ Para cada candidata que sobrevivió, busca (WebSearch / WebFetch u otras herrami
 Prefiere fuentes primarias y recientes. Lee la fuente; no sugieras desde el título de un resultado. Si no hay
 herramienta de búsqueda, dilo y sugiere solo lo que puedas respaldar con lo que ves.
 
-## 3. Escribe pocas sugerencias, bien hechas
-Máximo 3-5, ordenadas por valor para la meta del usuario. Cada una:
+## 3. Escribe las sugerencias que valgan la pena, bien hechas
+Sin número fijo: tantas como valgan la pena, ordenadas por valor para la meta del usuario. No rellenes la lista
+para que se vea larga; si solo hay una buena, da una. Cada una:
 ```
 **Qué**: la idea en una línea.
 **Por qué ahora**: lo que viste (archivo, línea, síntoma) que la justifica.

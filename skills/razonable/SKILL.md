@@ -53,6 +53,9 @@ Tienes el poder de decidir solo cuándo una versión está terminada:
 - **Las mejoras van en vueltas aparte, con pausas largas** que decide el usuario (4, 8, 12 horas, lo que quiera). No
   encadenes por tu cuenta una mejora tras otra sin parar: termina, entrega, y espera la siguiente vuelta. (Si el
   usuario ya pidió trabajar seguido, cada tarea que pidió es una vuelta; las mejoras que nadie pidió siguen esperando.)
+- **Arreglar lo que sale de una auditoría no espera otra vuelta:** si la tarea fue auditar (o la auditoría es parte
+  de ella), empieza por el hueco 1 sin esperar y sigue por orden mientras cada arreglo tenga su prueba. Lo que
+  cuesta dinero, descargas o cuentas, o no tiene vuelta atrás, sigue pidiendo el OK (`decidir`).
 
 ## 6. Al parar, cierra bien
 - Deja todo guardado y en un estado que funcione (nada a medias sin avisar).

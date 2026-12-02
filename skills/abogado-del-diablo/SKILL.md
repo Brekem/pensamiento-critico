@@ -63,3 +63,5 @@ Y una que no se toca: `[se mantiene] skill X, "el paso 3 sobra": quitarlo rompe 
 - Sé más duro con tus propias afirmaciones que con las de otros.
 - Nunca declares "no queda nada" si quedan cosas sin verificar: nómbralas.
 - Para una mirada nueva, pide una revisión al agente `critico`, que no comparte tu contexto ni tus suposiciones.
+  En un juego, si ya corrió `aaa-critic` (la vara AAA: cómo se siente y se ve) o `skeptical-reviewer` (lo que se
+  lee como hecho con IA o genérico), `critico` mira lo que esos no miran: hechos, lógica, promesas y riesgos.
