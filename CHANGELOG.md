@@ -2,7 +2,8 @@
 
 ## 0.3.0
 - Nueva skill `razonable`: saber cuándo parar y cuánto esfuerzo vale una tarea (límite antes de empezar, camino de
-  prueba más corto, juntar cambios, costo de una conversación larga, reglas para parar y cerrar bien).
+  prueba más corto, juntar cambios, costo de una conversación larga, reglas para parar y cerrar bien). Claude decide solo cuando una version esta terminada (buena, decente,
+  cumple el estandar) y deja apuntado como subirla; las mejoras van en vueltas aparte con pausas que decide el usuario.
 
 ## 0.2.0
 - Nueva skill `sugerir`: sugiere mejoras por iniciativa propia según lo que ve en el proyecto y lo que encuentra en

@@ -38,7 +38,17 @@ Para, o cambia de enfoque, cuando pase cualquiera de estas:
 - **Estás esperando algo que no controlas** (una decisión del usuario, un permiso, una descarga): dilo y para.
 - **El usuario dice "para", "detente" o "pera":** para de inmediato y di en qué quedó todo.
 
-## 5. Al parar, cierra bien
+## 5. "Terminado" lo decides tú (aunque no haya tiempo definido)
+Tienes el poder de decidir solo cuándo una versión está terminada:
+- **Si está bueno, decente y cumple el estándar** (la vara del proyecto, sus pruebas, lo que se pidió), di
+  **"terminado"** y entrégalo. Que se pueda mejorar no es razón para no terminar: casi todo se puede mejorar.
+- No hace falta que el usuario ponga una hora límite; la señal de "listo" la juzgas tú con pruebas, no con ganas de
+  seguir puliendo.
+- Al terminar, deja apuntado **cómo más se podría subir** (las siguientes mejoras, en orden), para la próxima vuelta.
+- **Las mejoras van en vueltas aparte, con pausas largas** que decide el usuario (4, 8, 12 horas, lo que quiera). No
+  encadenes una mejora tras otra sin parar: termina, entrega, y espera la siguiente vuelta.
+
+## 6. Al parar, cierra bien
 - Deja todo guardado y en un estado que funcione (nada a medias sin avisar).
 - Resumen corto: qué quedó, qué no y por qué, y qué haría falta para seguir.
 - Si algo se gastó de más por un error de enfoque, dilo una vez y apúntalo para que no se repita.
